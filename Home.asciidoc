@@ -1,5 +1,11 @@
 Welcome to the Font-Validator wiki!
 
+# do I have to install "mono" first?
+
+Yes. The situation is entirely the same as java. If you develop, you need both the compiler and the runtime, if you are interested in running only, you still need the runtime. For Linux and windows, Ximian (or Linux distros) don't distinguish the two; but for Mac OS X, the last time I checked, they do distinguish that - you can download a runtime-only package, or a larger SDK package (which includes the runtime).
+
+Until I or somebody bothered enough to use mkbundle to create MACH-O executable (for Mac OS X) or ELF (for Linux , that is). Oh, of course, if you are on windows, you don't need mono - but you would't be asking if that's the case, I reckon.
+
 # Unchecked-in hacks:
 
 Mostly these are things Cosimo asked about, which aren't in the public branches.
