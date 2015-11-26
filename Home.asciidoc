@@ -6,6 +6,14 @@ Yes. The situation is entirely the same as java. If you develop, you need both t
 
 Until I or somebody bothered enough to use mkbundle to create MACH-O executable (for Mac OS X) or ELF (for Linux , that is). Oh, of course, if you are on windows, you don't need mono - but you would't be asking if that's the case, I reckon.
 
+# filing issues
+
+Use 
+https://github.com/Microsoft/Font-Validator/issues/8
+for 'update to 2015 spec'.
+
+Questions, suggestions, pulls about past codes go to Microsoft's issue tracker. My issue tracker is for the parts I added - the OS/2 multi-lingual code page support, the freetype backend, the DSIG check, the Makefile and the build system (there wasn't any - MS removed those before I got it) - I also added bug fixes, etc to specific fonts I see, etc, and questions about those changes can go there also.
+
 # Unchecked-in hacks:
 
 Mostly these are things Cosimo asked about, which aren't in the public branches.
