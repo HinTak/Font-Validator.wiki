@@ -60,7 +60,8 @@ $ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
 ```
 
 "b54" was tagged as FontVal 2.0, as it was the last which did not involve augmenting FreeType's internal data structure.
-"b06" does not either - it added two externally visible routines and one variable.
+"b06" does not either - it added two externally visible routines and one variable,
+outside of FreeType standard API.
 
 After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
 ( http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html ).
