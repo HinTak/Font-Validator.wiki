@@ -13,7 +13,7 @@ A negative contribution is where somebody demands one-to-one explanations and ha
 The first patch, also known as "b06" afterwards, was posted to freetype-devel for review in July 2016. 
 The revised version from Werner Lemberg ( 
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
-has been used essentially unchanged subsequently for all FontVal release afterwards.
+has been used essentially unchanged subsequently for all FontVal releases afterwards.
 
 **Note that** b06 is unsafe to be applied to system-wide freetype. You are welcomed to improve on it to make it safe. Everything else depends on it.
 
