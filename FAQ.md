@@ -33,10 +33,9 @@ Hunk #37 succeeded at 7260 (offset 8 lines).
 $
 ```
 
-You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a the missing semi-colon.
-b06 is equivalent to the git tag https://github.com/HinTak/Font-Validator/releases/tag/snapshot_RELEASE_2016_07_10 and 
-https://github.com/HinTak/Font-Validator/releases/tag/snapshot_RELEASE_2016_07_10_empy .
-
+You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a missing semi-colon.
+Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` 
+https://github.com/HinTak/Font-Validator/releases .
 
 ## what about the "Debian Free Software Guidelines"?
 
