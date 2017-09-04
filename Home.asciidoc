@@ -2,9 +2,9 @@ Welcome to the Font-Validator wiki!
 
 # do I have to install "mono" first?
 
-Yes. The situation is entirely the same as java. If you develop, you need both the compiler and the runtime, if you are interested in running only, you still need the runtime. For Linux and windows, Ximian (or Linux distros) don't distinguish the two; but for Mac OS X, the last time I checked, they do distinguish that - you can download a runtime-only package, or a larger SDK package (which includes the runtime).
+As of FontVal 2.1.1, you don't. Ready-to-use native binaries are available for Mac OS X and Linux at https://github.com/HinTak/Font-Validator/releases .
 
-Until I or somebody bothered enough to use mkbundle to create MACH-O executable (for Mac OS X) or ELF (for Linux , that is). Oh, of course, if you are on windows, you don't need mono - but you would't be asking if that's the case, I reckon.
+Mono is only needed if you are interested in contributing to the development.
 
 # filing issues
 
