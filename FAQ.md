@@ -83,9 +83,9 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 I uploaded all the brief analysis results of the ~3000 libre fonts shipped in Fedora 24 in July 2016:
 http://htl10.users.sourceforge.net/tmp/FontVal-test-results-2016July/
-( The actual posts are https://lists.freedesktop.org/archives/create/2016-July/005218.html 
-https://lists.freedesktop.org/archives/create/2016-August/005222.html ). And on the anniversary, I re-analysed the ~3200 libre fonts shipped in Fedora 26 . The 2017 summary was posted in
-https://lists.freedesktop.org/archives/create/2017-August/005276.html .
+( The actual posts are [post 1](https://lists.freedesktop.org/archives/create/2016-July/005218.html) 
+[post 2](https://lists.freedesktop.org/archives/create/2016-August/005222.html) ). And on the anniversary, I re-analysed the ~3200 libre fonts shipped in Fedora 26 . The 2017 summary was posted in
+[post 3](https://lists.freedesktop.org/archives/create/2017-August/005276.html) .
 
 Debian people are welcomed to look at the reports and contribute to improving libre fonts.
 
