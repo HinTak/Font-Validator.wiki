@@ -15,7 +15,7 @@ The revised version from Werner Lemberg (
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
 has been used essentially unchanged subsequently for all FontVal releases afterwards.
 
-**Note that** b06 is unsafe to be applied to system-wide freetype. You are welcomed to improve on it to make it safe. Everything else depends on it.
+**Note that** b06 is unsafe to be applied to system-wide freetype. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it.
 
 ```
 $ cd /tmp
@@ -36,6 +36,46 @@ $
 You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a missing semi-colon.
 Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` 
 https://github.com/HinTak/Font-Validator/releases .
+
+## Why the name "b06"?
+
+The proprietary 1.0 backend from Microsoft was capable of emitting exactly 70 warnings or errors about hinting instructions in fonts.
+(76 documented, 2 unused, and 4 outside the backend in the C# part of the code).
+
+Patch 1 implements 6 of the 70. "b" for beginning/beta/build, if you want.
+
+| Patch set     | git tags      |
+| ------------- | ------------- |
+| b06           | `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` |
+| b41           | `snapshot_RELEASE_2016_07_14` and `snapshot_RELEASE_2016_07_14_empy` |
+| b54           | `FontVal-2.0.0` and `FontVal-2.0.0-py` |
+
+
+"b54" is culmulatively about 1900 lines:
+
+
+```
+$ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
+1865
+```
+
+"b54" was tagged as FontVal 2.0, as it was the last which did not involve augmenting FreeType's internal data structure.
+"b06" does not either - it added two externally visible routines and one variable.
+
+After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
+( http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html ).
+
+FontVal 2.1 is officially "b70+15" and funnctionally supercedes the legacy 1.0 backend. It is about 3000 lines.
+
+```
+$ git diff VER-2-8-100-g587264cfd.. | wc -l
+2941
+```
+
+Including the never-posted "b68+x", it just so happened that backends were cross-built for Mac and Windows whenever the patch set increased
+by about 15k; so currently the full patch is 92k, and consists of 6 major patches plus a few dozen smaller ones to make a total of 33.
+
+People are welcomed to improve "b06" and make it suitable for public consumption. It is what everything else is based on.
 
 ## What about the "Debian Free Software Guidelines"?
 
