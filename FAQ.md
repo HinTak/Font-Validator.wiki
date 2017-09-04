@@ -10,7 +10,7 @@ A negative contribution is where somebody demands one-to-one explanations and ha
 
 ## Where is the patch?
 
-The firs patch, also known as "b06" afterwards, was posted to freetype-devel . 
+The first patch, also known as "b06" afterwards, was posted to freetype-devel for review in July 2016. 
 The revised version from Werner Lemberg 
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html
 has been used essentially unchanged subsequently for all FontVal release afterwards.
