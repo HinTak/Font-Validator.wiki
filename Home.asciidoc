@@ -1,12 +1,12 @@
 Welcome to the Font-Validator wiki!
 
-# do I have to install "mono" first?
+# Do I have to install "mono" first?
 
 As of FontVal 2.1.1, you don't. Ready-to-use native binaries are available for Mac OS X and Linux at https://github.com/HinTak/Font-Validator/releases .
 
 Mono is only needed if you are interested in contributing to the development.
 
-# filing issues
+# Filing issues
 
 Use 
 https://github.com/Microsoft/Font-Validator/issues/8
