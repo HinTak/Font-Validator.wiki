@@ -37,7 +37,7 @@ You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a missing semi-colon.
 Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` 
 https://github.com/HinTak/Font-Validator/releases .
 
-## what about the "Debian Free Software Guidelines"?
+## What about the "Debian Free Software Guidelines"?
 
 I uploaded all the brief analysis results of the ~3000 libre fonts shipped in Fedora 24 in July 2016:
 http://htl10.users.sourceforge.net/tmp/FontVal-test-results-2016July/
