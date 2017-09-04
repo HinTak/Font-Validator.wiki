@@ -64,7 +64,7 @@ $ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
 outside of FreeType standard API.
 
 After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
-( http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html ),
+( [b69 discussion thread](http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html) ),
 and where dependencies on compiler built-ins (gcc 5+, clang 3.4+) was introduced.
 
 FontVal 2.1 is officially "b70+15" and funnctionally supercedes the legacy 1.0 backend. It is about 3000 lines.
@@ -83,7 +83,7 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 I uploaded all the brief analysis results of the ~3000 libre fonts shipped in Fedora 24 in July 2016:
 http://htl10.users.sourceforge.net/tmp/FontVal-test-results-2016July/
-( The actual posts are [post 1](https://lists.freedesktop.org/archives/create/2016-July/005218.html) 
+( The actual posts are [post 1](https://lists.freedesktop.org/archives/create/2016-July/005218.html) ,
 [post 2](https://lists.freedesktop.org/archives/create/2016-August/005222.html) ). And on the anniversary, I re-analysed the ~3200 libre fonts shipped in Fedora 26 . The 2017 summary was posted in
 [post 3](https://lists.freedesktop.org/archives/create/2017-August/005276.html) .
 
