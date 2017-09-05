@@ -32,7 +32,7 @@ The revised version from Werner Lemberg (
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
 is used essentially unchanged, for all FontVal releases afterwards.
 
-**Note that** b06 is unsafe to be applied to system-wide freetype. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it.
+**Note that** b06 is unsafe to be applied to system-wide FreeType. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it.
 
 ```
 $ cd /tmp
