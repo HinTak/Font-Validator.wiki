@@ -5,7 +5,20 @@ See https://github.com/HinTak/Font-Validator/issues , https://github.com/Microso
 See also issues I filed against SharpFont, mono, etc. For example, the week I packaged for FontVal 2.1.1, I filed 3 issues at Xamarin's
 bugzilla on mono, closed one of them with 1 of my 6 pulls. i.e. You can have a go at the other two bugs I filed.
 
+You can also help catalog differences/bugs with the legacy 1.0 backend, or look at the problem of
+[running the legacy backend in stock wine](https://github.com/madewokherd/wine-mono/issues/29) .
+
+The [win64 patch](https://github.com/HinTak/Font-Validator/blob/master/freetype-win64-2.8.patch) has also a
+number of [issue](https://github.com/HinTak/Font-Validator/issues/27),
+[discussion 1](http://lists.nongnu.org/archive/html/freetype-devel/2017-05/msg00073.html),
+[discussion 2](https://github.com/Robmaister/SharpFont.Dependencies/pull/5)
+, and could do with some love.
+
 Please also see "negative contribution" below.
+
+Lastly, you can also [donating to the effort](https://sourceforge.net/p/hp-pxl-jetready/donate/) . And you can also suggest that to
+some stakeholders such as [google fonts](https://github.com/googlefonts), [google fonts](https://github.com/google/fonts) too.
+Google is rich. If Google wants something, they can surely affort to pay for it.
 
 # I want to asked you some questions.
 
@@ -15,13 +28,15 @@ font related developments happens at [freedesktop CREATE mailing list](https://l
 In fact they started it -
 [post from Cosimo Lupo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
 [post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
+[This post from Dave](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00029.html) explains his role in the whole thing.
 I only came in two days later - [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
 
 Please also see "negative contribution" below.
 
 ## What is a "negative contribution"?
 
-A negative contribution is where somebody demands one-to-one explanations and hand-holding walk-throughs. Time spent explaining issues to one person is time lost to the community. This is called a negative contribution.
+A negative contribution is where somebody demands one-to-one explanations and the monopoly of hand-holding walk-throughs.
+Time spent explaining issues to one person is time lost to the community. This is called a "negative contribution".
 
 # The "heavily customized" FreeType backend
 
@@ -32,7 +47,10 @@ The revised version from Werner Lemberg (
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
 is used essentially unchanged, for all FontVal releases afterwards.
 
-**Note that** b06 is unsafe to be applied to system-wide FreeType. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it.
+**Note that** b06 is unsafe to be applied to system-wide FreeType. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it. [This](http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00012.html) was one of the earliest objections.
+If you need to change it, please keep [the C# side](https://github.com/HinTak/Font-Validator/blob/master/Compat/Compat.cs) and
+the [python side](https://github.com/HinTak/freetype-py/tree/fontval-diag) in sync.
+
 
 ```
 $ cd /tmp
@@ -80,9 +98,9 @@ $ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
 "b06" and up to "b54" added two externally visible routines and one variable,
 outside of FreeType standard API.
 
-After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
+After "b54", there was a "b66" . Various "b68+x" were never posted; "b69" was discussed in freetype-devel
 ( [b69 discussion thread](http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html) ).
-b69 depends on compiler built-ins (gcc 5+, clang 3.4+). It was the reason
+"b69" depends on compiler built-ins (gcc 5+, clang 3.4+). It was the reason
 why there is a FontVal 2.1.1 after 2.1 .
 
 A year after "b54",
@@ -107,7 +125,17 @@ Not being afraid of breaking system-wide font-rendering and breaking usage of yo
 is a significant advantage. Besides, the majority of old users are windows users.
 Whereas from download statistics, the majority of users in total are Mac users. There are no known linux users (except me).
 
+Also until quite recently, the patch set wasn't "complete" - the number refers to what proportion of the legacy backend is
+implemented. There are 70 in total. b68 to b70 itself was a 12k diff, and requires switching to a newer cross-compiler.
+
 People are welcomed to improve "b06" and make it suitable for public consumption. Then discussion about the rest can happen.
+
+## I don't like C#; can I use Python instead?
+
+The functionaliy of the hinting instruction analysis is also available under python. See this
+[post](http://lists.nongnu.org/archive/html/freetype-devel/2017-03/msg00049.html) for instruction .
+You'll need the python code from
+[the fontval-diag branch of freetype-py](https://github.com/HinTak/freetype-py/tree/fontval-diag)
 
 ## What about the "Debian Free Software Guidelines"?
 
@@ -120,3 +148,21 @@ http://htl10.users.sourceforge.net/tmp/FontVal-test-results-2016July/
 Debian people are welcomed to look at the reports and contribute to improving libre fonts.
 
 I don't use Debian. I met Ian Murdock a few times in conferences and meetings; and perhaps had a few dinners and drinks with him among other people. I think it is quite sad. May he R.I.P.
+
+## Why don't you do X, what I told you to do?
+
+You are welcomed to make a positive contribution to Font Validator's development,
+in many of the ways stated.
+
+Please also see "negative contribution" above.
+
+######
+
+Collected info from
+[post](https://github.com/googlefonts/fontbakery-dashboard/issues/1)
+[post](https://github.com/googlefonts/fontbakery/issues/1297)
+[](https://github.com/googlefonts/fontbakery/issues/1270)
+[](https://github.com/googlefonts/fontbakery-dashboard/issues/6)
+[](https://github.com/googlefonts/fontbakery/issues/1336)
+[post](https://github.com/googlefonts/fontbakery/issues/1524)
+[post](https://github.com/googlefonts/fontbakery/issues/703)
