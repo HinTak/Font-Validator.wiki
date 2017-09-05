@@ -2,6 +2,16 @@
 
 See https://github.com/HinTak/Font-Validator/issues , https://github.com/Microsoft/Font-Validator/issues , take your pick. Please also see "negative contribution" below.
 
+# I want to asked you some questions.
+
+Discussion about FreeType happens at [freetype-devel mailing list](https://lists.nongnu.org/mailman/listinfo/freetype-devel). General libre
+font related developments happens at [freedesktop CREATE mailing lis](https://lists.freedesktop.org/mailman/listinfo/create) .
+@davelab6 and @anthrotype are usually CC'ed on all FontVal related matters. In fact they started it
+[first post from Cosimo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
+[first post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
+I only came in two days later at [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
+Please also see "negative contribution" below.
+
 ## What is a "negative contribution"?
 
 A negative contribution is where somebody demands one-to-one explanations and hand-holding walk-throughs. Time spent explaining issues to one person is time lost to the community. This is called a negative contribution.
