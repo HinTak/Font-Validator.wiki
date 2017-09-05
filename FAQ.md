@@ -13,8 +13,8 @@ Discussion about FreeType happens at [freetype-devel mailing list](https://lists
 font related developments happens at [freedesktop CREATE mailing list](https://lists.freedesktop.org/mailman/listinfo/create) .
 [@davelab6](https://github.com/davelab6) and [@anthrotype](https://github.com/anthrotype) are usually CC'ed on all FontVal related matters.
 In fact they started it
-[first post from Cosimo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
-[first post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
+[post from Cosimo Lupo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
+[post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
 I only came in two days later at [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
 
 Please also see "negative contribution" below.
