@@ -51,8 +51,8 @@ $
 ```
 
 You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a missing semi-colon.
-Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` 
-https://github.com/HinTak/Font-Validator/releases .
+Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` in the
+[releases](https://github.com/HinTak/Font-Validator/releases) .
 
 ### Why the name "b06"?
 
@@ -76,8 +76,8 @@ $ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
 1865
 ```
 
-"b54" was tagged as FontVal 2.0, as it was the last which did not involve augmenting FreeType's internal data structure.
-"b06" does not either - it added two externally visible routines and one variable,
+"b54" was tagged as FontVal 2.0, as it was the last which did not involve augmenting FreeType's existing internal data structures.
+"b06" and up to "b54" added two externally visible routines and one variable,
 outside of FreeType standard API.
 
 After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
@@ -85,6 +85,7 @@ After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was disc
 b69 depends on compiler built-ins (gcc 5+, clang 3.4+). It was the reason
 why there is a FontVal 2.1.1 after 2.1 .
 
+A year after "b54",
 FontVal 2.1 is officially "b70+15", and detects 15 more warnings and errors than, and functionally supercedes,
 the legacy 1.0 backend. It is about 3000 lines.
 
