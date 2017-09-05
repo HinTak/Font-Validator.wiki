@@ -79,7 +79,7 @@ outside of FreeType standard API.
 After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
 ( [b69 discussion thread](http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html) ),
 and where dependencies on compiler built-ins (gcc 5+, clang 3.4+) was introduced. It was also the reason
-why there is a FontVal 2.1.1.
+why there is a FontVal 2.1.1 after 2.1 .
 
 FontVal 2.1 is officially "b70+15", and detects 15 more warnings and errors than, and functionally supercedes,
 the legacy 1.0 backend. It is about 3000 lines.
@@ -90,9 +90,19 @@ $ git diff VER-2-8-100-g587264cfd.. | wc -l
 ```
 
 Including the never-posted "b68+x", it just so happened that backends were cross-built for Mac and Windows whenever the patch set increased
-by about 15k; so currently the full patch is 92k, and consists of 6 major patches plus a few dozen smaller ones to make a total of 33.
+by about 15k; so as of FontVal 2.1, the full patch is 92k, and consists of 6 major patches plus a few dozen smaller ones to make a total of 33.
 
 People are welcomed to improve "b06" and make it suitable for public consumption. It is what everything else is based on.
+
+## Why did you not try harder to upstream the patch?
+
+People who ask this question, please also see "negative contribution" above.
+
+Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
+is a significant advantage. Besides, the majority of old users are windows users.
+Whereas from download statistics, the majority of users in total are Mac users. There are no known linux users (except me).
+
+People are welcomed to improve "b06" and make it suitable for public consumption. Then discussion about the rest can happen.
 
 ## What about the "Debian Free Software Guidelines"?
 
