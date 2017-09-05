@@ -12,10 +12,10 @@ Please also see "negative contribution" below.
 Discussion about FreeType happens at [freetype-devel mailing list](https://lists.nongnu.org/mailman/listinfo/freetype-devel). General libre
 font related developments happens at [freedesktop CREATE mailing list](https://lists.freedesktop.org/mailman/listinfo/create) .
 [@davelab6](https://github.com/davelab6) and [@anthrotype](https://github.com/anthrotype) are usually CC'ed on all FontVal related matters.
-In fact they started it
+In fact they started it -
 [post from Cosimo Lupo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
 [post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
-I only came in two days later at [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
+I only came in two days later - [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
 
 Please also see "negative contribution" below.
 
@@ -30,7 +30,7 @@ A negative contribution is where somebody demands one-to-one explanations and ha
 The first patch, also known as "b06" afterwards, was posted to freetype-devel for review in July 2016. 
 The revised version from Werner Lemberg ( 
 http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
-has been used essentially unchanged subsequently for all FontVal releases afterwards.
+is used essentially unchanged, for all FontVal releases afterwards.
 
 **Note that** b06 is unsafe to be applied to system-wide freetype. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it.
 
