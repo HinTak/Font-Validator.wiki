@@ -81,7 +81,8 @@ After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was disc
 and where dependencies on compiler built-ins (gcc 5+, clang 3.4+) was introduced. It was also the reason
 why there is a FontVal 2.1.1.
 
-FontVal 2.1 is officially "b70+15" and funnctionally supercedes the legacy 1.0 backend. It is about 3000 lines.
+FontVal 2.1 is officially "b70+15", and detects 15 more warnings and errors than, and functionally supercedes,
+the legacy 1.0 backend. It is about 3000 lines.
 
 ```
 $ git diff VER-2-8-100-g587264cfd.. | wc -l
