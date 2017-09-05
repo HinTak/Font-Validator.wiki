@@ -165,3 +165,6 @@ Please also see "negative contribution" above.
 [](https://github.com/googlefonts/fontbakery/issues/1336)
 [-](https://github.com/googlefonts/fontbakery/issues/1524)
 [-](https://github.com/googlefonts/fontbakery/issues/703)
+[](https://github.com/googlefonts/fontbakery/issues/1335)
+[](https://github.com/googlefonts/fontbakery/issues/704)
+[](https://github.com/googlefonts/fontbakery/issues/1021)
