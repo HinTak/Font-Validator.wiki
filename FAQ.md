@@ -79,7 +79,7 @@ The proprietary 1.0 backend from Microsoft was capable of emitting exactly 70 wa
 
 Patch 1 implements 6 of the 70. "b" for beginning/beta/build, if you want.
 
-| Patch set     | git tags      |
+| Patch set     | FontVal git tags      |
 | ------------- | ------------- |
 | b06           | `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` |
 | b41           | `snapshot_RELEASE_2016_07_14` and `snapshot_RELEASE_2016_07_14_empy` |
