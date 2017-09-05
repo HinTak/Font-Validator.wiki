@@ -77,8 +77,8 @@ $ git diff VER-2-6-4..snapshot_RELEASE_2016_07_17_build54_round2 | wc -l
 outside of FreeType standard API.
 
 After "b54", there was a "b66" . Various "b68+x" were never posted; b69 was discussed in freetype-devel
-( [b69 discussion thread](http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html) ),
-and where dependencies on compiler built-ins (gcc 5+, clang 3.4+) was introduced. It was also the reason
+( [b69 discussion thread](http://lists.gnu.org/archive/html/freetype-devel/2017-06/msg00015.html) ).
+b69 depends on compiler built-ins (gcc 5+, clang 3.4+). It was the reason
 why there is a FontVal 2.1.1 after 2.1 .
 
 FontVal 2.1 is officially "b70+15", and detects 15 more warnings and errors than, and functionally supercedes,
