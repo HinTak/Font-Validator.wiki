@@ -158,11 +158,10 @@ Please also see "negative contribution" above.
 
 ######
 
-Collected info from
-[post](https://github.com/googlefonts/fontbakery-dashboard/issues/1)
-[post](https://github.com/googlefonts/fontbakery/issues/1297)
+[-](https://github.com/googlefonts/fontbakery-dashboard/issues/1)
+[](https://github.com/googlefonts/fontbakery/issues/1297)
 [](https://github.com/googlefonts/fontbakery/issues/1270)
 [](https://github.com/googlefonts/fontbakery-dashboard/issues/6)
 [](https://github.com/googlefonts/fontbakery/issues/1336)
-[post](https://github.com/googlefonts/fontbakery/issues/1524)
-[post](https://github.com/googlefonts/fontbakery/issues/703)
+[-](https://github.com/googlefonts/fontbakery/issues/1524)
+[-](https://github.com/googlefonts/fontbakery/issues/703)
