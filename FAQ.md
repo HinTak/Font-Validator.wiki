@@ -2,13 +2,17 @@
 
 See https://github.com/HinTak/Font-Validator/issues , https://github.com/Microsoft/Font-Validator/issues , take your pick.
 
+See also issues I filed against SharpFont, mono, etc. For example, the week I packaged for FontVal 2.1.1, I filed 3 issues at Xamarin's
+bugzilla on mono, closed one of them with 1 of my 6 pulls. i.e. You can have a go at the other two bugs I filed.
+
 Please also see "negative contribution" below.
 
 # I want to asked you some questions.
 
 Discussion about FreeType happens at [freetype-devel mailing list](https://lists.nongnu.org/mailman/listinfo/freetype-devel). General libre
 font related developments happens at [freedesktop CREATE mailing list](https://lists.freedesktop.org/mailman/listinfo/create) .
-@davelab6 and @anthrotype are usually CC'ed on all FontVal related matters. In fact they started it
+[@davelab6](https://github.com/davelab6) and [@anthrotype](https://github.com/anthrotype) are usually CC'ed on all FontVal related matters.
+In fact they started it
 [first post from Cosimo](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00021.html) and
 [first post from Dave Crossland](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00025.html) .
 I only came in two days later at [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
@@ -50,7 +54,7 @@ You do `CFLAGS=-DFT_DIAGNOSTICS ./configure`, and fix a missing semi-colon.
 Patch b06 is equivalent to the git tag `snapshot_RELEASE_2016_07_10` and `snapshot_RELEASE_2016_07_10_empy` 
 https://github.com/HinTak/Font-Validator/releases .
 
-## Why the name "b06"?
+### Why the name "b06"?
 
 The proprietary 1.0 backend from Microsoft was capable of emitting exactly 70 warnings or errors about hinting instructions in fonts.
 (76 documented, 2 unused, and 4 outside the backend in the C# part of the code).
