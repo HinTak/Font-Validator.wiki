@@ -9,7 +9,8 @@ You can also help catalog differences/bugs with the legacy 1.0 backend, or look 
 [running the legacy backend in stock wine](https://github.com/madewokherd/wine-mono/issues/29) .
 
 The [win64 patch](https://github.com/HinTak/Font-Validator/blob/master/freetype-win64-2.8.patch) has also a
-number of [issue](https://github.com/HinTak/Font-Validator/issues/27),
+number of [issue 1](https://github.com/HinTak/Font-Validator/issues/27), [issue 2](https://github.com/Robmaister/SharpFont/pull/112),
+[more info about issue 2](https://github.com/Robmaister/SharpFont.Dependencies/pull/5),
 [discussion 1](http://lists.nongnu.org/archive/html/freetype-devel/2017-05/msg00073.html),
 [discussion 2](https://github.com/Robmaister/SharpFont.Dependencies/pull/5)
 , and could do with some love.
