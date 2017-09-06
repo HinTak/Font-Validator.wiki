@@ -152,7 +152,7 @@ Debian people are welcomed to look at the reports and contribute to improving li
 
 I don't use Debian. I met Ian Murdock a few times in various conferences and meetings; and perhaps had a few dinners and drinks with him among other people, and found him agreeable enough. I think it is quite sad, what happened to him. May he R.I.P.
 
-## Why don't you spend time do X, what I told you to do?
+## Why don't you spend time doing X, what I told you to do?
 
 You are welcomed to make a positive contribution to Font Validator's development,
 in many of the ways stated.
