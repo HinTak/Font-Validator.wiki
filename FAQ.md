@@ -171,3 +171,4 @@ Please also see "negative contribution" above.
 [](https://github.com/googlefonts/fontbakery/issues/1335)
 [](https://github.com/googlefonts/fontbakery/issues/704)
 [](https://github.com/googlefonts/fontbakery/issues/1021)
+[](https://github.com/google/fonts/issues/1137)
