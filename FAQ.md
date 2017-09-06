@@ -19,7 +19,7 @@ Please also see "negative contribution" below.
 
 Lastly, you can also [donating to the effort](https://sourceforge.net/p/hp-pxl-jetready/donate/) . And you can also suggest that to
 some stakeholders such as [google fonts](https://github.com/googlefonts), [google fonts](https://github.com/google/fonts) too.
-Google is rich. If Google wants something, they can surely affort to pay for it.
+Google is rich. If Google wants something, they can surely afford to pay for it.
 
 # I want to asked you some questions.
 
