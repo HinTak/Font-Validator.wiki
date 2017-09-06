@@ -136,7 +136,9 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 The functionaliy of the hinting instruction analysis is also available under python. See this
 [post](http://lists.nongnu.org/archive/html/freetype-devel/2017-03/msg00049.html) for instruction .
 You'll need the python code from
-[the fontval-diag branch of freetype-py](https://github.com/HinTak/freetype-py/tree/fontval-diag)
+[the fontval-diag branch of freetype-py](https://github.com/HinTak/freetype-py/tree/fontval-diag) .
+
+The python interface also being minimal, allows non-opentype font through - e.g. It can be used for analyzing hinting instructions in v1 woff and dfont's, for example.
 
 ## What about the "Debian Free Software Guidelines"?
 
