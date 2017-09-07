@@ -122,7 +122,7 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 People who ask this question, please also see "negative contribution" above.
 
-Not all changes appropriate to font diagnostics (detailed, spend as
+Not all changes appropriate to font diagnostics (detailed, verbose, spend as
 much time as necessary, and look at problems at some details,
 tracking states and precise usage of resources)
 is suitable for font rendering (fast and quiet, and skip over problems quickly,
