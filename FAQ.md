@@ -137,6 +137,41 @@ implemented. There are 70 in total. b68 to b70 itself was a 12k diff, and requir
 
 People are welcomed to improve "b06" and make it suitable for public consumption. Then discussion about the rest can happen.
 
+## What other changes went into FreeType?
+
+Patches submitted . Note that a few of the table tests in Font Validator requires the `FT_LOAD_COMPUTE_METRICS` patch,
+which first appears in FreeType 2.6.1.
+
+```
+$ git log --author=Hin-Tak --format=oneline origin/master
+39af82ebbf3b55f45300eccc7660f388efd09d0b Changelog: typo, chromium issue id is 2276 instead of 2278
+603121c05024aa0b9326bd07eda007da53fcbba4 Fix `FT_UINT_TO_POINTER' macro for Windows.
+5efba4c4dcc865edbc2b40134b6a1b8ae3caadae Fix tracing messages.
+3a528bbe5aec292598f655567ac48a06e3d2c137 [truetype] Record the end of IDEFs.
+b8398720556ae561d568361f73733978b7730db7 Stray character in ChangeLog.21.
+265ade8e807819e6a3f93671df1382c56ba50f85 Add new FT_LOAD_COMPUTE_METRICS load flag.
+```
+
+Bugs reported or changes suggested:
+
+```
+$ git log --grep=Hin-Tak --format=oneline origin/master
+39af82ebbf3b55f45300eccc7660f388efd09d0b Changelog: typo, chromium issue id is 2276 instead of 2278
+5efda13f60d5845d5df6437f2b8d3f55898393fe [sfnt] Return proper scaling values for SBIX bitmaps.
+6e5445a232cbdbf18a45629cf2f12a81c043607f [truetype] Fix error handling for embedded bitmaps.
+ddf38726996d2293ea11f6f322ae5abb9049fbed [truetype] Fix commit from 2014-11-24.
+86eb43a99437c455d54fccf1fa3aef2793d9ded8 * src/truetype/ttinterp.c (Ins_MIRP): Fix copy-and-paste error.
+4187753970107f5892df78dad87968ab2ffb1b28 [bzip2, gzip, lzw] Harmonize function signatures with prototype.
+b8398720556ae561d568361f73733978b7730db7 Stray character in ChangeLog.21.
+e962a914fdee0e442c3a3da8650edf0c04f1dae4 Avoid `long long' warnings with older gcc compilers. Problem reported by Hin-Tak Leung <htl10@users.sourceforge.net>.
+e2d2b1544f24413fa62e0c845184b429eb227e9d [ftrfork] Fix the face order difference between POSIX and Carbon.
+8af2a1cd9505d918e0ae83b78ee1556a421f5e37 [truetype] Typo.
+427b176893c0d7770d9e712eff688472288d4242 [truetype] Improve handling of buggy embedded bitmap strikes.
+2862686996955651538bf9e4481b52d3ff8bad74 [truetype] Don't trust `maxp's `maxSizeOfInstructions'.
+274207eb9a0e3bb20edf30e9a62e25120d5d15e5 [sfnt] Ignore invalid magic number in `head' or `bhed'.
+d56e544d653b09c657911629557ffc5277a503e3 Add an important comment.
+```
+
 ## I don't like C#; can I use Python instead?
 
 The functionaliy of the hinting instruction analysis is also available under python. See this
