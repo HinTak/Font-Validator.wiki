@@ -122,8 +122,9 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 People who ask this question, please also see "negative contribution" above.
 
-Not all changes appropriate to font diagnostics (detailed, spend as much time as necessary)
-is suitable for font rendering (fast and quiet).
+Not all changes appropriate to font diagnostics (detailed, spend as
+much time as necessary, and look at problem at some detail)
+is suitable for font rendering (fast and quiet, and skip over problems quickly).
 
 Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
 is a significant advantage. Besides, the majority of old users are windows users.
