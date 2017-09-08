@@ -122,6 +122,15 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 People who ask this question, please also see "negative contribution" above.
 
+Werner Lemberg of FreeType gave this [response](http://lists.nongnu.org/archive/html/freetype-devel/2017-09/msg00015.html):
+
+```
+... the target of FreeType is *not* font
+validation.  For this reason some errors necessary by FontValidator
+will never be reported by FreeType, which instead tries to understand
+even malformed fonts as much as possible.
+```
+
 Not all changes appropriate to font diagnostics (detailed, verbose, spend as
 much time as necessary, and look at problems at some details,
 tracking states and precise usage of resources)
