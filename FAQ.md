@@ -181,6 +181,32 @@ e2d2b1544f24413fa62e0c845184b429eb227e9d [ftrfork] Fix the face order difference
 d56e544d653b09c657911629557ffc5277a503e3 Add an important comment.
 ```
 
+## What are the "heavily curated" backport forks of SharpFont?
+
+Font Validator uses the ComputeMetrics patches for a few of the
+table tests, which are standard parts of FreeType 2.6.1 and
+SharpFont v3.1.0. These are used as they are, for about 6 months
+after SharpFont v3.1.0, until b06.
+
+However, upstream SharpFont had received from another contributor
+a large number of very visual-studio centric re-arrangements
+and merges related to developments for mobiles and Window tablets,
+and has been completely broken regarding building with
+open-source tool chains for some time now.
+
+Hence Font Validator 2.0 and 2.1 uses heavily curated backport forks of
+SharpFont before the above mentioned merge, as well as
+incoporating a memory-stream patch from [yet another contributor
+which had not been merged](https://github.com/Robmaister/SharpFont.Dependencies/pull/5).
+The memory-stream patch, which can solve the non-ascii file name
+limitations of SharpFont when running under genuine windows
+(instead of mono), turn out to have stability problems
+and was unhooked in Font Validator after 2.0, before 2.1.
+In addition to the memory-stream patch, the heavily curated backport forks
+of SharpFont also contains a number of Font Validator related
+changes. Most of these are filed upstream in various
+stages of potential merges.
+
 ## I don't like C#; can I use Python instead?
 
 The functionaliy of the hinting instruction analysis is also available under python. See this
