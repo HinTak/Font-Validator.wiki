@@ -188,7 +188,7 @@ table tests, which are standard parts of FreeType 2.6.1 and
 SharpFont v3.1.0. These are used as they are, for about 6 months
 after SharpFont v3.1.0, until b06.
 
-However, upstream SharpFont had received from another contributor
+Upstream SharpFont had received from another contributor
 a large number of very visual-studio centric re-arrangements
 and merges related to developments for mobiles and Window tablets,
 and has been completely broken regarding building with
