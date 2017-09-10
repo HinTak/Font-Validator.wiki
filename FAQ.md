@@ -193,8 +193,8 @@ a large number of very visual-studio centric re-arrangements
 and merges related to developments for mobiles and Window tablets,
 and has been completely broken regarding building with
 open-source tool chains for some time now.
-Upstream is aware of the breakage from a few issues I filed
-- It breaks in more ways than one.
+Upstream is aware of the breakage from a few issues I filed -
+It breaks in more ways than one.
 
 Hence Font Validator 2.0 and 2.1 uses heavily curated backport forks of
 SharpFont before the above mentioned merge, as well as
