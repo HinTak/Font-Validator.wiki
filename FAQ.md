@@ -210,6 +210,8 @@ of SharpFont also contains a number of Font Validator related
 changes. Most of these are filed upstream in various
 stages of potential merges.
 
+They are the "v*+fixes" branches on my SharpFont fork on github.
+
 ## I don't like C#; can I use Python instead?
 
 The functionaliy of the hinting instruction analysis is also available under python. See this
