@@ -184,7 +184,8 @@ d56e544d653b09c657911629557ffc5277a503e3 Add an important comment.
 ## What are the "heavily curated" backport forks of SharpFont?
 
 Font Validator uses the ComputeMetrics patches for a few of the
-table tests, which are standard parts of FreeType 2.6.1 and
+table tests  besides the hinting instruction diagnostics (a.k.a. "rasterization test").
+The ComputeMetrics patches are standard parts of FreeType 2.6.1 and
 SharpFont v3.1.0. These are used as they are, for about 6 months
 after SharpFont v3.1.0, until b06.
 
