@@ -199,8 +199,10 @@ It breaks in more ways than one.
 
 Hence Font Validator 2.0 and 2.1 uses heavily curated backport forks of
 SharpFont before the above mentioned merge, as well as
-incoporating a memory-stream patch from [yet another contributor
-which had not been merged](https://github.com/Robmaister/SharpFont.Dependencies/pull/5).
+incoporating a memory-stream patch set
+( [patch1](https://github.com/Robmaister/SharpFont.Dependencies/pull/5)
+and [patch2](https://github.com/Robmaister/SharpFont/pull/112) )
+from yet another contributor which had not been merged.
 The memory-stream patch, which can solve the non-ascii file name
 limitations of SharpFont when running under genuine windows
 (instead of mono), turn out to have stability problems
