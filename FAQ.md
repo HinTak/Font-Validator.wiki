@@ -1,5 +1,5 @@
 # I want to help, where do I start?
-
+1;4803;0c
 See https://github.com/HinTak/Font-Validator/issues , https://github.com/Microsoft/Font-Validator/issues , take your pick.
 
 See also issues I filed against SharpFont, mono, etc. For example, the week I packaged for FontVal 2.1.1, I filed 3 issues at Xamarin's
@@ -193,6 +193,8 @@ a large number of very visual-studio centric re-arrangements
 and merges related to developments for mobiles and Window tablets,
 and has been completely broken regarding building with
 open-source tool chains for some time now.
+Upstream is aware of the breakage from a few issues I filed
+- It breaks in more ways than one.
 
 Hence Font Validator 2.0 and 2.1 uses heavily curated backport forks of
 SharpFont before the above mentioned merge, as well as
