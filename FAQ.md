@@ -135,7 +135,8 @@ Not all changes appropriate to font diagnostics (detailed, verbose, spend as
 much time as necessary, and look at problems at some details,
 tracking states and precise usage of resources)
 is suitable for font rendering (fast and quiet, and skip over problems quickly,
-over-allocate resources slightly, assuming that font designers can make mistakes). Some of the changes will never be accepted.
+over-allocate resources slightly, catering for implementation
+differences in graphics engines, and assuming that font designers can make mistakes). Some of the changes will never be accepted.
 
 Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
 is a significant advantage. Besides, the majority of old users are windows users.
