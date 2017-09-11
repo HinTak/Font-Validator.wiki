@@ -1,5 +1,5 @@
 # I want to help, where do I start?
-1;4803;0c
+
 See https://github.com/HinTak/Font-Validator/issues , https://github.com/Microsoft/Font-Validator/issues , take your pick.
 
 See also issues I filed against SharpFont, mono, etc. For example, the week I packaged for FontVal 2.1.1, I filed 3 issues at Xamarin's
@@ -135,7 +135,7 @@ Not all changes appropriate to font diagnostics (detailed, verbose, spend as
 much time as necessary, and look at problems at some details,
 tracking states and precise usage of resources)
 is suitable for font rendering (fast and quiet, and skip over problems quickly,
-always over-allocate slightly for user errors). Some of the changes will never be accepted.
+over-allocate resources slightly, assuming that font designers can make mistakes). Some of the changes will never be accepted.
 
 Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
 is a significant advantage. Besides, the majority of old users are windows users.
