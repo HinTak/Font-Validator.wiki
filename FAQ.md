@@ -32,6 +32,10 @@ In fact they started it -
 [This post from Dave](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00029.html) explains his role in the whole thing.
 I only came in two days later - [first post on FontVal from Hin-Tak](http://lists.nongnu.org/archive/html/freetype-devel/2015-06/msg00038.html) .
 
+# You are not answering my e-mails.
+
+Sorry, what can I say?
+
 Please also see "negative contribution" below.
 
 ## What is a "negative contribution"?
@@ -146,6 +150,10 @@ Also until quite recently, the patch set wasn't "complete" - the number refers t
 implemented. There are 70 in total. b68 to b70 itself was a 12k diff, and requires switching to a newer cross-compiler.
 
 People are welcomed to improve "b06" and make it suitable for public consumption. Then discussion about the rest can happen.
+
+## Requests to comment on proposed improvements on b06 go unanswered.
+
+If it looks like it has not been tested, I will not comment.
 
 ## What other changes went into FreeType?
 
