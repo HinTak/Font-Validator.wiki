@@ -155,6 +155,8 @@ People are welcomed to improve "b06" and make it suitable for public consumption
 
 If it looks like it has not been tested, I will not comment.
 
+If it breaks Font Validator without offering a fix, I will not comment.
+
 ## What other changes went into FreeType?
 
 Patches submitted . Note that a few of the table tests in Font Validator requires the `FT_LOAD_COMPUTE_METRICS` patch,
