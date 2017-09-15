@@ -49,4 +49,4 @@ we divert to the 32-bit backend, but 64-bit windows needs to be properly support
 system-wide desktop FreeType. There is only one Linux user of FontVal (me). It is my code and I do not trust my own code to
 try that configuration. The pre-release process of 2.2 will try patching system-wide desktop FreeType, use it to analyse
 all of Fedora (29) libre fonts, while normal desktop activities occur, to try to understand the impact of the change
-if accidentally applied. The full patchset will not be posted, if at all, until FontVal 2.2 is tested successfully that way.
+if accidentally and zealously applied. The full patchset will not be posted, if at all, until FontVal 2.2 is tested successfully that way.
