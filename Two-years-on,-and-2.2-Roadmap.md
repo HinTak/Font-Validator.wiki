@@ -22,7 +22,7 @@ As part of the pre-release process as well as major changes, the entire sets of 
 
 Werner and I have a mutual understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, these contributions to FreeType were made:
 
-- because the customized backend is periodically cross-compiled for windows and Mac OS X, build problems for those platforms were discovered. Fixes were offered or checked.
+- because the customized backend is periodically cross-compiled for windows and Mac OS X, build problems for those platforms were discovered. Fixes were offered and/or checked.
 
 - when the massive patch set (currently about 3000 lines to mainly one 8500-line file, the truetype instruction interpreter code) is periodically rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
 
