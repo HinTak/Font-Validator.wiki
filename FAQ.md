@@ -167,7 +167,7 @@ performance loss) to use the FontVal-customized Freetype system-wise
 for webbrowsing, or even your terminal. It will not be posted, if at all, before
 FontVal 2.2 .
 
-It is my two-year+ work and I will only post it, until I am happy to have it out there. Not before that.
+It is my two-year+ work and I will not post it, until I am happy to have it out there. Not before that.
 I do not need to give a reason or a time.
  
 ## What other changes went into FreeType?
