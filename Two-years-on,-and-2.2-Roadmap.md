@@ -3,7 +3,7 @@
 ## The 2nd anniversary
 
 FontVal 2.0 was tagged about a year after the source was opened. It was released because all of missing parts were re-implemented; and
-reached the end of what FreeType could do without significant archtectural change and enhancement.
+reached the end of what FreeType could do without significant architectural change and enhancement.
 
 FontVal 2.1 happened a year after 2.0. All of the remaining, difficult-to-implement features of the legacy 1.0 backend were re-implemented,
 as well as offers FreeType-specific diagnostics.
@@ -20,7 +20,7 @@ As part of the pre-release process as well as major changes, the entire sets of 
 
 ## Unique contributions to FreeType
 
-Werner and I have an understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, these contributions to FreeType were made:
+Werner and I have a mutual understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, these contributions to FreeType were made:
 
 - because the customized backend is periodically cross-compiled for windows and Mac OS X, build problems for those platforms were discovered. Fixes were offered or checked.
 
