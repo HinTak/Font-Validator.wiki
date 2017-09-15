@@ -54,6 +54,6 @@ if accidentally and zealously applied. The full patchset will not be posted, if 
 **Note:** Apple announced they will stop LD*/DYLD* overrides to stop people hacking their system binaries with custom library overrides.
 The Mono people came up with a new and clever way of bundling host-native libraries to cope, without depending on these variables.
 The FontVal 2.1.1 binaries (Mac OS X and Unbuntu) were built in the new way, and fully operational without a visible custom freetype hanging
-around. It was a very rough ride to try out the new technology, and Christian Demmer offered his help to try my Mac OS X binaries *seven*
+around. It was a very rough ride to try out the new technology, and Christian Demmer offered his help to try my Mac OS X binaries **seven**
 times before I did it correctly. He deserves honorary mention in the 2.1.1 release notes. I am offended that people won't even give it a
 try and  insist that they need to build freetype themselves on Linux. They do not.
