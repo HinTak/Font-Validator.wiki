@@ -164,7 +164,7 @@ See also the [Font Validator 2.2 Roadmap](https://github.com/HinTak/Font-Validat
 Font Validator 2.2 is currently scheduled for at least 18 months after Font Validator 2.1 .
 One of the goals is to look into the impact of, and making it safe (with a
 performance loss) to use the FontVal-customized Freetype system-wise
-for webbrowsing, or even your terminal. It will not be posted, if at all, before
+for webbrowsing, or even your terminal. The full patch set will not be posted, if at all, before
 FontVal 2.2 .
 
 **Note:** Apple announced they will stop LD*/DYLD* overrides to stop people hacking their system binaries with custom library overrides.
