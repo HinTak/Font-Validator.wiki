@@ -24,7 +24,7 @@ Werner and I have a mutual understanding that much of FontVal-related enhancemen
 
 - because the customized backend is periodically cross-compiled for windows and Mac OS X, build problems for those platforms were discovered. Fixes were offered or checked.
 
-- when the massive patch set (currently about 3000 lines to mainly one 8500-line file) is periodically rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
+- when the massive patch set (currently about 3000 lines to mainly one 8500-line file, the truetype instruction interpreter code) is periodically rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
 
 - There were miscellaneous improvements per fonts, per subtlety of implementation differences with the proprietary engines (Apple's and Microsoft's), and others.
 
