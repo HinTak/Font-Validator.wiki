@@ -16,7 +16,7 @@ FontVal 2.1 offers both sets and therefore is also called b70+15.
 
 ## The annual survey on state of libre fonts
 
-As part of the pre-release process as well as major changes, the entire sets of libre fonts shipped by fedora is thrown at FontVal; result and details were posted in the first year, summary was posted in the 2nd year (FontVal 2.1 started to ship gpg-signed ubuntu linux all-in-one binaries, thus details no longer needed to be posted.) While it is hoped that the community will act on the reports on libre fonts, the annual process provides a metrics about the state of libre fonts.
+As part of the pre-release process as well as major changes, the entire sets of 3000+ libre fonts shipped by fedora is thrown at FontVal; result and details were posted in the first year, summary was posted in the 2nd year (FontVal 2.1 started to ship gpg-signed ubuntu linux all-in-one binaries, thus details no longer needed to be posted.) While it is hoped that the community will act on the reports on libre fonts, the annual process provides a metrics about the state of libre fonts.
 
 ## Unique contributions to FreeType
 
