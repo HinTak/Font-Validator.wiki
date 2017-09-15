@@ -5,7 +5,7 @@
 FontVal 2.0 was tagged about a year after the source was opened. It was released because all of missing parts were re-implemented; and
 reached the end of what FreeType could do without significant architectural change and enhancement.
 
-FontVal 2.1 happened a year after 2.0. All of the remaining, difficult-to-implement features of the legacy 1.0 backend were re-implemented,
+FontVal 2.1 happened a year after 2.0. All of the remaining, difficult-to-implement features of the Microsoft legacy 1.0 backend were re-implemented,
 as well as offers FreeType-specific diagnostics.
 
 An overview: about 54 of the 70 types of errors/warnings from the legacy Microsoft 1.0 backend is do-able in not-very-drastically-altered
