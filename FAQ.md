@@ -157,7 +157,7 @@ If it looks like it has not been tested, I will not comment.
 
 If it breaks Font Validator without offering a fix, I will not comment.
 
-## When will the patch set be posted?
+## When will the full patch set be posted?
 
 See also the [Font Validator 2.2 Roadmap](https://github.com/HinTak/Font-Validator/wiki/Two-years-on,-and-2.2-Roadmap) entry.
 
@@ -167,6 +167,9 @@ performance loss) to use the FontVal-customized Freetype system-wise
 for webbrowsing, or even your terminal. It will not be posted, if at all, before
 FontVal 2.2 .
 
+It is my two-year+ work and I will only post it, until I am happy to have it out there. Not before that.
+I do not need to give a reason or a time.
+ 
 ## What other changes went into FreeType?
 
 Patches submitted . Note that a few of the table tests in Font Validator requires the `FT_LOAD_COMPUTE_METRICS` patch,
