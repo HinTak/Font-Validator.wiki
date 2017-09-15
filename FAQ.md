@@ -159,7 +159,7 @@ If it breaks Font Validator without offering a fix, I will not comment.
 
 ## When will the patch set be posted?
 
-See also the Font Validator 2.2 Roadmap entry.
+See also the [Font Validator 2.2 Roadmap](https://github.com/HinTak/Font-Validator/wiki/Two-years-on,-and-2.2-Roadmap) entry.
 
 Font Validator 2.2 is currently scheduled for 18 months after Font Validator 2.1 .
 One of the goals is to look into the impact of, and making it safe (with a
