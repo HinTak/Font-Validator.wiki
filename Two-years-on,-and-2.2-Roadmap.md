@@ -40,6 +40,8 @@ These are the release criteria for FontVal 2.2:
 - Georg Seifert's MacUI code currently lives on the `embedding-ironpython` branch. The MacUI code will be looked at and merged into mainline.
 The built-in python interpreter will also be offered as standard when the branch merges.
 
+- also when the `embedding-ironpython` branch get merged (which is branched because of the different versions of IronPython binaries and requirements), have a look at the situation of all the bundled binaries: SharpFont, Georg's quite massive additions of all sort of Mac binaries, IronPython, a few of the windows resource files, webkit-sharp, FreeType, the CHM, etc.
+
 - There are some nasty bugs related to the Windows 64-bit Freetype backend. In the late 2.1.x binary (the `*-x86.zip`),
 we divert to the 32-bit backend, but 64-bit windows needs to be properly supported.
 
