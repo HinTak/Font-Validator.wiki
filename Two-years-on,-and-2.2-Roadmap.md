@@ -1,23 +1,52 @@
 # The value of the Font Validator project
 
+## The 2nd anniversary
+
+FontVal 2.0 was tagged about a year after the source was opened. It was released because all of missing parts were re-implemented; and
+reached the end of what FreeType could do without significant archtectural change and enhancement.
+
+FontVal 2.1 happened a year after 2.0. All of the remaining, difficult-to-implement features of the legacy 1.0 backend were re-implemented,
+as well as offers FreeType-specific diagnostics.
+
+An overview: about 54 of the 70 types of errors/warnings from the legacy Microsoft 1.0 backend is do-able in not-very-drastically-altered
+FreeType. i.e. about 16 were difficult to do and took another year, after the two-week burst to get to b54/FontVal 2.0.
+FreeType itself offers about 15 diagnostics which were not in the Microsoft legacy backend.
+
+FontVal 2.1 offers both sets and therefore is also called b70+15.
+
 ## The annual survey on state of libre fonts
 
-FontVal 2.0 was tagged about a year after the source was opened. FontVal 2.1 happened a year after 2.0.
-
-As part of the pre-release process as well as major changes, the entire sets of libre fonts shipped by fedora is thrown at FontVal; result and details were posted in the first year, summary was posted in the 2nd year (FontVal 2.1 started to ship gpg-siged ubuntu linux all-in-one binaries, thus details no longer needed to be posted.) While it is hoped that the community will act on the reports on libre fonts, the annual process provides a metric about the state of libre fonts.
+As part of the pre-release process as well as major changes, the entire sets of libre fonts shipped by fedora is thrown at FontVal; result and details were posted in the first year, summary was posted in the 2nd year (FontVal 2.1 started to ship gpg-siged ubuntu linux all-in-one binaries, thus details no longer needed to be posted.) While it is hoped that the community will act on the reports on libre fonts, the annual process provides a metrics about the state of libre fonts.
 
 ## Unique contributions to FreeType
 
-Werner and I have an understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, I have made these contributions:
+Werner and I have an understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, these contributions to FreeType were made:
 
 - because the customized backend is periodically cross-compiled for windows and Mac OS X, build problems for those platforms were discovered. Fixes were offered or checked.
 
-- when the massive patch set (currently about 3000 lines to mainly one 8500-line file) is rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
+- when the massive patch set (currently about 3000 lines to mainly one 8500-line file) is periodically rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
 
+- There were miscelleous improvements per fonts, per subtlety of implementation differences with the proprietary engines (Apple's and Microsoft's), and others.
 
+## FontVal 2.2 Roadmap and Release Criteria
 
- 
+FontVal 2.1.x provides official gpg-signed binaries for all 3 major platforms, Windows, Mac OS X and Linux (Ubuntu). They work
+well enough as stand-alone all-in-one binaries. Functionally, 2.1 also implements all of the legacy 1.0 backend's feature plus extra
+FreeType-specific diagnostics. So FontVal 2.2 is not going to be another annual release, but at least 1.5 year to co-incide
+with Fedora 29, if not later.
 
+These are the release criteria for FontVal 2.2:
 
+- Georg Seifert's MacUI code currently lives on the `embedding-ironpython` branch. The MacUI code will be looked at and merged into mainline.
+The built-in python interpreter will also be offered as standard when the branch merges.
 
-- The windows 
+- There are some nasty bugs related to the Windows 64-bit Freetype backend. In the late 2.1.x binary (the `*-x86.zip`),
+we divert to the 32-bit backend, but 64-bit windows needs to be properly supported.
+
+- Acculmulated enough micellaneous changes in the C# code to make it worth making a new release.
+
+- open-source fanatics want the full FontVal-FreeType patch set posted. It is simply not suitable for patching against
+system-wide desktop FreeType. There is only one Linux user of FontVal (me). It is my code and I do not trust my own code to
+try that configuration. The pre-release process of 2.2 will try patching system-wide desktop FreeType, use it to analyse
+all of Fedora (29) libre fonts, while normal desktop activities occur, to try to understand the impact of the change
+if accidentally applied. The full patchset will not be posted, if at all, until FontVal 2.2 is tested successfully that way.

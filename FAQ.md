@@ -157,6 +157,16 @@ If it looks like it has not been tested, I will not comment.
 
 If it breaks Font Validator without offering a fix, I will not comment.
 
+## When will the patch set be posted?
+
+See also the Font Validator 2.2 Roadmap entry.
+
+Font Validator 2.2 is currently scheduled for 18 months after Font Validator 2.1 .
+One of the goals is to look into the impact of, and making it safe (with a
+performance loss) to use the FontVal-customized Freetype system-wise
+for webbrowsing, or even your terminal. It will not be posted, if at all, before
+FontVal 2.2 .
+
 ## What other changes went into FreeType?
 
 Patches submitted . Note that a few of the table tests in Font Validator requires the `FT_LOAD_COMPUTE_METRICS` patch,
