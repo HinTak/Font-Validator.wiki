@@ -23,7 +23,7 @@ gathered over the years). Nonetheless, some general impressions are gained:
 
 - libre fonts show few flaws, and also fewer interesting flaws, in the hinting department. That's not because libre fonts are better; quite the contrary. That mostly is because libre fonts do not try very hard, compared to the proprietary ones.
 
-- many of the libre fonts are unmaintained or poorly maintained, and being passively carried forward by Linux distros. 
+- many of the libre fonts are unmaintained or poorly maintained, and being passively carried forward by Linux distros, year after year.
 
 ## Unique contributions to FreeType
 
