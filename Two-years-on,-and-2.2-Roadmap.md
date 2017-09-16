@@ -33,6 +33,11 @@ Werner and I have a mutual understanding that much of FontVal-related enhancemen
 
 - when the massive patch set (currently about 3000 lines to mainly one 8500-line file, the truetype instruction interpreter code) is periodically rebased to track FreeType's development, newly introduced mistakes in surround code were spotted and corrected.
 
+- As part of the pre-release process and major changes, the entire 3000+ libre fonts shipped by Fedora is thrown at FontVal for testing. Bugs in the underlying FreeType code have been spotted that way.
+
+- As part of the "regression" testing against the Microsoft legacy 1.0 backend, results from libre fonts (3000+) and proprietary fonts (also about 3000+, consisting of about 2000+ CJK fonts collected over the years and 700 Apple OS shipping fonts and 300 Microsoft OS shipping fonts)
+are compared between the new backend and the old. FreeType's compatibility with proprietary engines is discussed and improved.
+
 - There were miscellaneous improvements per fonts, per subtlety of implementation differences with the proprietary engines (Apple's and Microsoft's), and others.
 
 ## FontVal 2.2 Roadmap and Release Criteria
