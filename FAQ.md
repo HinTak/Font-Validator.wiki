@@ -135,18 +135,21 @@ will never be reported by FreeType, which instead tries to understand
 even malformed fonts as much as possible.
 ```
 
-Not all changes appropriate to font diagnostics (detailed, verbose, spend as
+- Not all changes appropriate to font diagnostics (detailed, verbose, spend as
 much time as necessary, and look at problems at some details,
 tracking states and precise usage of resources)
 is suitable for font rendering (fast and quiet, and skip over problems quickly,
 over-allocate resources slightly, catering for implementation
 differences in graphics engines, and assuming that font designers can make mistakes). Some of the changes will never be accepted.
 
-Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
-is a significant advantage. Besides, the majority of old users are windows users.
+- Not being afraid of breaking system-wide font-rendering and breaking usage of your own computer
+is a significant advantage. The code has never been tested that way, and currently has a number
+of fatal flaws in that area, and not suitable to be upstream'ed.
+
+- Besides, the majority of old users are windows users.
 Whereas from download statistics, the majority of users in total are Mac users. There are no known linux users (except me).
 
-Also until quite recently, the patch set wasn't "complete" - the number refers to what proportion of the legacy backend is
+- Also until quite recently, the patch set wasn't "complete" - the number refers to what proportion of the legacy backend is
 implemented. There are 70 in total. b68 to b70 itself was a 12k diff, and requires switching to a newer cross-compiler.
 
 People are welcomed to improve "b06" and make it suitable for public consumption. Then discussion about the rest can happen.
