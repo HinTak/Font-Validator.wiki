@@ -18,6 +18,13 @@ FontVal 2.1 offers both sets and therefore is also called b70+15.
 
 As part of the pre-release process as well as major changes, the entire sets of 3000+ libre fonts shipped by fedora is thrown at FontVal; result and details were posted in the first year, summary was posted in the 2nd year (FontVal 2.1 started to ship gpg-signed ubuntu linux all-in-one binaries, thus details no longer needed to be posted.) While it is hoped that the community will act on the reports on libre fonts, the annual process provides a metrics about the state of libre fonts.
 
+It is not possible for one person to look at 3000+ reports on libre fonts. (and another 3000+ from proprietary fonts, much of them CJK 
+gathered over the years). Nonetheless, some general impressions are gained:
+
+- libre fonts show few flaws, and also fewer interesting flaws, in the hinting department. That's not because libre fonts are better; quite the contrary. That mostly is because libre fonts do not try very hard, compared to the proprietary ones.
+
+- many of the libre fonts are unmaintained or poorly maintained, and being passively carried forward by Linux distros. 
+
 ## Unique contributions to FreeType
 
 Werner and I have a mutual understanding that much of FontVal-related enhancement is not appropriate to FreeType's role as a font rendering engine. It therefore will likely never be merged, and perhaps exists permanently as a maintained patch set. Nonetheless, during the 2 years development, these contributions to FreeType were made:
