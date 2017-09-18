@@ -40,6 +40,12 @@ are compared between the new backend and the old. FreeType's compatibility with 
 
 - There were miscellaneous improvements per fonts, per subtlety of implementation differences with the proprietary engines (Apple's and Microsoft's), and others.
 
+## User base
+
+Understandably, since it was windows-only, a size-able amount of users are windows users. Somewhat surprisingly, there are **more** mac users. (Obviously a missed opportunity for Microsoft there). There is no known Linux users (except me).
+By country, the majority of downloads is from US, followed by Germany
+a distance second , then UK. As of mid-September 2017, over 1100 copies had been downloaded, about 40% are Mac users, and also about 40% are US users.
+
 ## FontVal 2.2 Roadmap and Release Criteria
 
 FontVal 2.1.x provides official gpg-signed binaries for all 3 major platforms, Windows, Mac OS X and Linux (Ubuntu). They work
