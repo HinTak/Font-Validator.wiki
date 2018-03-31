@@ -177,6 +177,49 @@ The FontVal 2.1.1 binaries (Mac OS X and Unbuntu) were built in the new way, and
 It is my two-year+ work and I will not post it, until I am happy to have it out there. Not before that.
 I do not need to give a reason or a time.
  
+Extracts from [this thread](https://github.com/googlefonts/fontbakery/issues/1704) - Dave Crossland:
+
+```
+Felipe wants to contribute. I want to direct people to contribute. But
+if no one can see the complete current codebase, how can
+they contribute to the open issues? They can't, and they won't. No one
+is going to contribute to an open source project where
+source code isn't available. Simple as that.
+```
+
+My response:
+
+```
+I did not see the complete original Fontval code either. Microsoft did not
+release their backend code . You can tell me not to work on Fontval 3 years
+ago with exact same argument. Dave, you probably
+should have. If you apply the same argument 3 years ago, it would
+save us all a lot of pain.
+```
+
+To put it in context, Dave Crossland was the one who lobbied the incomplete code to be released for me to work on.
+
+Here are 3 reasons at least that the backend code will not be released:
+
+- the backend code will not be released as long as any hostile fork exists.
+
+- the backend code will not be released until it is tested safe to function patching against Linux's system-wide FreeType.
+(currently scheduled for 2019 spring/summer in the Fedora 29 time frame). It will be a private testing only, and you'll need to
+first convince me to risk and sacrify my own box's stability.
+
+- the backend code will not be released until FontVal is not my personal project. That, specifically means, that the sum total of
+community code contribution to the C# part exceeds my own. The backend code is currently just over 100k with a line count of
+about 3000 . So try contributing 3000 lines of C# code, before trying to argue on that.
+
+These are the 3 reasons at least. If I think of a 4th, etc, I'll add to the list. These conditions will not be removed.
+
+Please also read the "negative contribution" entry in the FAQ. It was written specifically as a consequence of Felipe's behavior
+last summer.
+
+### What is a hostile fork?
+
+A fork that (1) does not contribute to upstream, (2) intentionally incompatible, (3) breaking existing usage(s), is called a hostile fork.
+
 ## What other changes went into FreeType?
 
 Patches submitted . Note that a few of the table tests in Font Validator requires the `FT_LOAD_COMPUTE_METRICS` patch,
