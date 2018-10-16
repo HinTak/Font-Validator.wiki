@@ -53,9 +53,9 @@ http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00016.html )
 is used essentially unchanged, for all FontVal releases afterwards.
 
 **Note that** b06 is unsafe to be applied to system-wide FreeType. You are welcomed to improve on it to make it safe for public consumption. Everything else depends on it. [This](http://lists.nongnu.org/archive/html/freetype-devel/2016-07/msg00012.html) was one of the earliest objections.
-If you need to change it, please keep [the C# side](https://github.com/HinTak/Font-Validator/blob/master/Compat/Compat.cs) and
-the [python side](https://github.com/HinTak/freetype-py/tree/fontval-diag) in sync.
-
+If you need to change it, please keep [the C# side](https://github.com/HinTak/Font-Validator/blob/master/Compat/Compat.cs),
+the [python side](https://github.com/HinTak/freetype-py/tree/fontval-diag) and the
+[perl side](https://github.com/HinTak/p5-Font-FreeType/tree/font-diag) in sync.
 
 ```
 $ cd /tmp
