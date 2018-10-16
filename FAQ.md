@@ -199,7 +199,7 @@ save us all a lot of pain.
 
 To put it in context, Dave Crossland was the one who lobbied the incomplete code to be released for me to work on.
 
-Here are 3 reasons at least that the backend code will not be released:
+Here are 4 reasons at least that the backend code will not be released:
 
 - the backend code will not be released as long as any hostile fork exists.
 
@@ -211,7 +211,14 @@ first convince me to risk and sacrify my own box's stability.
 community code contribution to the C# part exceeds my own. The backend code is currently just over 100k with a line count of
 about 3000 . So try contributing 3000 lines of C# code, before trying to argue on that.
 
-These are the 3 reasons at least. If I think of a 4th, etc, I'll add to the list. These conditions will not be removed.
+- Microsoft had removed the rasterization module, as well as refused to send me a more up-to-date binary privately,
+although signs suggested that development continued for 4 more years after the last public update.
+The rasterization module is based on the windows graphic kernel (win32k.sys), and understandably, there are too many security
+implications understandably. The decline to send a more up-to-date binary had always been stated as due to "concerns about
+reverse-engineering". Now that the work is mostly completed, before it is posted, it must be carefully checked for any
+hints on that.
+
+These are the 4 reasons at least. If I think of a 5th, etc, I'll add to the list. These conditions will not be removed.
 
 Please also read the "negative contribution" entry in the FAQ. It was written specifically as a consequence of Felipe's behavior
 last summer.
