@@ -209,7 +209,7 @@ first convince me to risk and sacrify my own box's stability.
 
 - the backend code will not be released until FontVal is not my personal project. That, specifically means, that the sum total of
 community code contribution to the C# part exceeds my own. The backend code is currently just over 100k with a line count of
-about 3000 . So try contributing 3000 lines of C# code, before trying to argue on that.
+about 3000 . So try contributing 3000 lines of C# code, before argue on that.
 
 - Microsoft had removed the code for the rasterization module, as well as refused to send me a more up-to-date binary privately for reference,
 although signs suggested that development continued for 6 more years after the last public update.
