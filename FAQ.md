@@ -234,6 +234,7 @@ which first appears in FreeType 2.6.1.
 
 ```
 $ git log --author=Hin-Tak --format=oneline origin/master
+71e29fe1c95b3a41e4df9b46e5cda5c0042d4f3d [truetype] Match ttdebug's naming of instruction mnemonics.
 39af82ebbf3b55f45300eccc7660f388efd09d0b Changelog: typo, chromium issue id is 2276 instead of 2278
 603121c05024aa0b9326bd07eda007da53fcbba4 Fix `FT_UINT_TO_POINTER' macro for Windows.
 5efba4c4dcc865edbc2b40134b6a1b8ae3caadae Fix tracing messages.
@@ -246,6 +247,7 @@ Bugs reported or changes suggested:
 
 ```
 $ git log --grep=Hin-Tak --format=oneline origin/master
+7f82c6db84cde06dc9561c70a14823461acc6e2b Update Visual C 2010 project files.
 39af82ebbf3b55f45300eccc7660f388efd09d0b Changelog: typo, chromium issue id is 2276 instead of 2278
 5efda13f60d5845d5df6437f2b8d3f55898393fe [sfnt] Return proper scaling values for SBIX bitmaps.
 6e5445a232cbdbf18a45629cf2f12a81c043607f [truetype] Fix error handling for embedded bitmaps.
@@ -313,6 +315,9 @@ http://htl10.users.sourceforge.net/tmp/FontVal-test-results-2016July/
 ( The actual posts are [post 1](https://lists.freedesktop.org/archives/create/2016-July/005218.html) ,
 [post 2](https://lists.freedesktop.org/archives/create/2016-August/005222.html) ). And on the anniversary, I re-analysed the ~3200 libre fonts shipped in Fedora 26 . The 2017 summary was posted in
 [post 3](https://lists.freedesktop.org/archives/create/2017-August/005276.html) .
+
+As of mid-2018, past and present analysis results of the ~3600 libre fonts shipped in Fedora and Unbuntu are posted at
+https://github.com/HinTak/FontVal-Tests-at-10pt , for easier navigation.
 
 Debian people are welcomed to look at the reports and contribute to improving libre fonts.
 
