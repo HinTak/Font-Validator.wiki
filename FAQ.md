@@ -214,7 +214,7 @@ about 3000 . So try contributing 3000 lines of C# code, before trying to argue o
 - Microsoft had removed the rasterization module, as well as refused to send me a more up-to-date binary privately,
 although signs suggested that development continued for 4 more years after the last public update.
 The rasterization module is based on the windows graphic kernel (win32k.sys), and understandably, there are too many security
-implications understandably. The decline to send a more up-to-date binary had always been stated as due to "concerns about
+implications. The decline to send a more up-to-date binary had always been stated as due to "concerns about
 reverse-engineering". Now that the work is mostly completed, before it is posted, it must be carefully checked for any
 hints on that.
 
