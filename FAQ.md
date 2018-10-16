@@ -295,7 +295,7 @@ stages of potential merges.
 
 They are the "v*+fixes" branches on my SharpFont fork on github.
 
-## I don't like C#; can I use Python instead?
+## I don't like C#; can I use Python/Perl instead?
 
 The functionaliy of the hinting instruction analysis is also available under python. See this
 [post](http://lists.nongnu.org/archive/html/freetype-devel/2017-03/msg00049.html) for instruction .
@@ -303,6 +303,8 @@ You'll need the python code from
 [the fontval-diag branch of freetype-py](https://github.com/HinTak/freetype-py/tree/fontval-diag) .
 
 The python interface also being minimal, allows non-opentype font through - e.g. It can be used for analyzing hinting instructions in v1 woff and dfont's, for example.
+
+There is a perl binding of the backend at [the fontval-diag branch of p5-Font-FreeType](https://github.com/HinTak/p5-Font-FreeType/tree/font-diag).
 
 ## What about the "Debian Free Software Guidelines"?
 
