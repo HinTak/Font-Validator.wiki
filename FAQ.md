@@ -199,7 +199,7 @@ save us all a lot of pain.
 
 To put it in context, Dave Crossland was the one who lobbied the incomplete code to be released for me to work on.
 
-Here are 4 reasons at least that the backend code will not be released:
+Here are 5 reasons at least that the backend code will not be released:
 
 - the backend code will not be released as long as any hostile fork exists.
 
@@ -218,7 +218,10 @@ implications. The decline to send a more up-to-date binary had always been state
 reverse-engineering". Now that the work is mostly completed, before it is posted, it must be carefully checked for any
 hints on that.
 
-These are the 4 reasons at least. If I think of a 5th, etc, I'll add to the list. These conditions will not be removed.
+- In tracing the win64 crash [issue 1](https://github.com/HinTak/Font-Validator/issues/27), which eventually led to HarfBuzz,
+the patch set has mushroomed to nearly 4000 lines to 126k for debugging. Mostly of it must be removed.
+
+These are the 5 reasons at least. If I think of a 6th, etc, I'll add to the list. These conditions will not be removed.
 
 Please also read the "negative contribution" entry in the FAQ. It was written specifically as a consequence of Felipe's behavior
 last summer.
