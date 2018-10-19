@@ -199,7 +199,7 @@ save us all a lot of pain.
 
 To put it in context, Dave Crossland was the one who lobbied the incomplete code to be released for me to work on.
 
-Here are 5 reasons at least that the backend code will not be released:
+Here are 6 reasons at least that the backend code will not be released:
 
 - the backend code will not be released as long as any hostile fork exists.
 
@@ -221,10 +221,18 @@ hints on that.
 - In tracing the win64 crash [issue 1](https://github.com/HinTak/Font-Validator/issues/27), which eventually led to HarfBuzz,
 the patch set has mushroomed to nearly 4000 lines to 126k for debugging. Mostly of it must be removed.
 
-These are the 5 reasons at least. If I think of a 6th, etc, I'll add to the list. These conditions will not be removed.
+- Catalog as much as the differences of the reports between the Microsoft backend and FreeType-based
+backend ( https://github.com/HinTak/FontVal-Tests-at-10pt ), document and resolve as either bugs in old,
+bugs in new, or simply differences in behavior of the rendering engines. Some of these are already
+documented (in the CHM file's source). In particular, in the events of a few types of errors, the
+Microsoft backend would abort, while the FreeType backend can continue somewhat further. Therefore
+they would agree on the first error, but the new backend emits a free more for the
+later instructions. This task is likely to take a long time, but a first pass must be made.
+
+These are the 6 reasons at least. If I think of a 7th, etc, I'll add to the list. These conditions will not be removed.
 
 Please also read the "negative contribution" entry in the FAQ. It was written specifically as a consequence of Felipe's behavior
-last summer.
+in summer 2017.
 
 ### What is a hostile fork?
 
