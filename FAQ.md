@@ -219,7 +219,7 @@ reverse-engineering". Now that the work is mostly completed, before it is posted
 hints on that.
 
 - In tracing the win64 crash [issue 1](https://github.com/HinTak/Font-Validator/issues/27), which eventually led to HarfBuzz,
-the patch set has mushroomed to nearly 4000 lines to 126k for debugging. Mostly of it must be removed.
+the patch set has mushroomed to nearly 4000 lines to 126k for debugging. Most of it must be removed.
 
 - Catalog as much as the differences of the reports between the Microsoft backend and FreeType-based
 backend ( https://github.com/HinTak/FontVal-Tests-at-10pt ), document and resolve as either bugs in old,
