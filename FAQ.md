@@ -202,6 +202,8 @@ To put it in context, Dave Crossland was the one who lobbied the incomplete code
 Here are 6 reasons at least that the backend code will not be released:
 
 - the backend code will not be released as long as any hostile fork exists.
+Before the "Catalog as much as the differences of the reports between the Microsoft backend and FreeType-based
+backend..." task below, it is simply inappropriate to fork, at all.
 
 - the backend code will not be released until it is tested safe to function patching against Linux's system-wide FreeType.
 (currently scheduled for 2019 spring/summer in the Fedora 29 time frame). It will be a private testing only, and you'll need to
@@ -216,7 +218,7 @@ although signs suggested that development continued for 6 more years after the l
 The rasterization module is based on the windows graphic kernel (win32k.sys), and understandably, there are too many security
 implications. The decline to send a more up-to-date binary had always been stated as due to "concerns about
 reverse-engineering". Now that the work is mostly completed, before it is posted, it must be carefully checked for any
-hints on that.
+code fragments or comments that Microsoft might be unhappy about.
 
 - In tracing the win64 crash [issue 1](https://github.com/HinTak/Font-Validator/issues/27), which eventually led to HarfBuzz,
 the patch set has mushroomed to nearly 4000 lines to 126k for debugging. Most of it must be removed.
