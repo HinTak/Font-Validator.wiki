@@ -277,6 +277,13 @@ e2d2b1544f24413fa62e0c845184b429eb227e9d [ftrfork] Fix the face order difference
 d56e544d653b09c657911629557ffc5277a503e3 Add an important comment.
 ```
 
+and to ttfautohint:
+
+```
+$ git log --format=oneline --grep=Hin-Tak
+f18b7c859c92111446ca991743dd709e347d0301 tafpgm.c: Fix stem width offset handling in storage area.
+```
+
 ## What are the "heavily curated" backport forks of SharpFont?
 
 Font Validator uses the ComputeMetrics patches for a few of the
