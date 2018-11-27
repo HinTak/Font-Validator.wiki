@@ -162,6 +162,19 @@ If it breaks Font Validator without offering a fix, I will not comment.
 
 ## When will the full patch set be posted?
 
+Short Answer: The current estimate is 2024, i.e. in five years' time.
+
+Long Answer: There are a number of tasks/conditions needed to be completed/met before it happens. The work needed is estimated to be
+about a year of full-time effort, spreading over 5 years. Three things worth noting are that:
+
+- There is a feasibility/willingness limit to time spent on an unfunded project in any given period.
+Therefore the work is spreaded over 5 years in the current unfunded manner. It cannot be shortened unfunded.
+
+- Time spent responding to arguments/flaming is also drawn from the same feasibility/willingness-limited quota pool.
+Therefore any argument/flaming attempts is likely to delay it.
+
+- Task 3 and 6 do not require access to the backend code. Others can contribute.
+
 See also the [Font Validator 2.2 Roadmap](https://github.com/HinTak/Font-Validator/wiki/Two-years-on,-and-2.2-Roadmap) entry.
 
 Font Validator 2.2 is currently scheduled for at least 18 months after Font Validator 2.1 .
