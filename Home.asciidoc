@@ -1,16 +1,4 @@
 Welcome to the Font-Validator wiki!
 
-# Do I have to install "mono" first?
-
-As of FontVal 2.1.1, you don't. Ready-to-use native binaries are available for Mac OS X and Linux at https://github.com/HinTak/Font-Validator/releases .
-
-Mono is only needed if you are interested in contributing to the development.
-
-# Filing issues
-
-Use 
-https://github.com/Microsoft/Font-Validator/issues/8
-for 'update to 2015 spec'.
-
-Questions, suggestions, pulls about past codes go to Microsoft's issue tracker. My issue tracker is for the parts I added - the OS/2 multi-lingual code page support, the freetype backend, the DSIG check, the Makefile and the build system (there wasn't any - MS removed those before I got it) - I also added bug fixes, etc to specific fonts I see, etc, and questions about those changes can go there also.
-
+If any further development happens at all, it would be at
+https://github.com/FontVal-extras/FontVal-RX/ , the enhancement to allow multiple and proprietary rasterizer backends.
